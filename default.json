@@ -14,6 +14,7 @@
     "minimumReleaseAgePackageManagerSync": true
   },
   "packageRules": [
+    // This organization uses npm-update-package to open npm dependency update PRs.
     {
       "matchManagers": ["npm"],
       "enabled": false
